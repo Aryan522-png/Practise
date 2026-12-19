@@ -1,2 +1,3 @@
 "this is a dev file"
 "new change made in dev file"
+AWS_ACCESS_KEY_ID = "AKIAIOSFODNN7EXAMPLE"
