@@ -1,2 +1,73 @@
-"this is a dev file"
-"new change made in dev file"
+Git is Version Control System also called source control—is software that tracks, organizes, and manages changes to files over time .
+
+Github runs on git which is used to manage files.
+
+Github Commands
+
+3 Stages are there :-
+
+Untracked -> Staged -> Tracked
+
+1] git status 
+
+Output :
+On branch master
+nothing to commit, working tree clean
+
+--If some file is changes :
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   devfile.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+2] git add filename/.  -> Moves the file to Staged state
+
+Output:
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        modified:   devfile.txt
+
+3] git commit -m "msg" -> moves the file or folder to tracked staged
+
+Output: [master 513d553] making chnages
+ 1 file changed, 8 insertions(+), 5 deletions(-)
+
+4] git remote -v -> gives the remote url 
+
+
+
+5] Need to add the Personal Access Token (PAT) in url using command -> git remote set-url origin "https://PAT@github.com/"
+
+6] git push origin main -> Pushes the file to main branch
+
+Branches 
+
+Branches in Git allow developers to work independently on different features, bug fixes, or improvements within the same repository without affecting the master branch.
+
+When we create a new branch, such as dev, from the master branch, it initially contains all the files and committed changes present in the master branch. However, any new files or modifications committed to the dev branch are not reflected in the master branch.
+
+To integrate these changes into the master branch, we can either perform a Git merge or create a Pull Request (PR) on GitHub, which allows the changes to be reviewed and approved before merging.
+
+Example of Development, Testing and Master branches
+
+Suppose a team is developing a Movie Booking Website. They maintain three branches in their Git repository:
+
+1. Development Branch (dev)
+
+Developers write code and implement new features, such as seat selection, payment integration and movie search, without affecting the production website.
+
+2. Testing Branch (testing)
+
+Once development is completed, developers raise a pull request from dev to testing. The testing team checks for bugs, security issues, performance issues and verifies whether the features work correctly.
+
+If bugs are found, developers fix them and submit the updated code for testing again.
+
+3. Master Branch (master)
+
+Once the code passes all the tests and is approved, a pull request is raised from testing to master. The stable code can then be deployed to production, where actual customers can use it.
+Workflow
+Development → Testing → Approval → Master → Production
